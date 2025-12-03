@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission form</title>
+</head>
+<body>
+    <h1>VIKAASA SCHOOLS</h1>
+    <form>
+        <fieldset>
+            <legend>
+                <h1>Registration details</h1>
+            </legend>
+            <label>Name of student: </label>
+            <input type="text" placeholder="enter your name"> <br><br>
+
+            <label>Name of Parent(Mother): </label>
+            <input type="text" placeholder="enter your mother name"> <br><br>
+
+            <label>Name of Parent(Father): </label>
+            <input type="text" placeholder="enter your father name"> <br><br>
+
+            <label>Email:(student's) </label>
+            <input type="email" placeholder="Enter student's email id"> <br><br>
+
+            <label>Email:(parent's) </label>
+            <input type="email" placeholder="Enter parents's email id"> <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="female" name="fav_language" value="female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="male" name="fav_language" value="male">
+            <label for="male">Male</label>
+    
+            <br><br>
+            <label>Choose your grade:(your present grade) </label>
+            <select name="grade" id="grade">
+                <option value="KG">KG</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+            </select>
+
+            <br><br>
+
+            <label>Choose your Birthaday: </label>
+            <input type="date"> <br><br>
+
+            <label>Address: </label><br>
+            <textarea rows="5" cols="50" name="description" id="address"> Enter description here</textarea>
+            <br>
+
+            <br><br>
+            <center>
+                <button type="button">Submit</button>
+                <button type="button">Reset</button>
+                <button type="button">Clear</button>
+            </center>
+        </fieldset>
+    </form>
+</body>
+</html>
